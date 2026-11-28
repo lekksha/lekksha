@@ -1,6 +1,3 @@
-- 👋 Hi, I’m @lekksha
-- 📫 How to reach me :
--  Telegram: @lekksha
 -  E-mail: lekksha@gmail.com
 
 <!---
